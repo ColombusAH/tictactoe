@@ -12,13 +12,12 @@ The next sheet put every piece inside a gray card. Those cards are gone. Each st
 
 ## What the cake photos show
 
-- Official BMW roundel, in more than one size
+- Official BMW roundel, in a large size and a smaller size
 - Real BMW cars as cake toppers
 - BMW M stripes: light blue, dark blue, red
 - **M4** beside the stripes
 - Checkered flags, and a checkered band
 - Wheels and a tire stack
-- A gold trophy
 
 No child’s name is included. The cakes use different names.
 
@@ -44,14 +43,13 @@ Cars:
 
 Logos and cake pieces:
 
-8. Official BMW roundel, several sizes
-9. Official BMW M logo
+8. Official BMW roundel, two larger sizes
+9. Official BMW M logo, larger
 10. BMW M4 wordmark
 11. BMW wheels
 12. Checkered flags
 13. Tire stack
-14. Gold trophy
-15. Checkered bands
+14. Checkered bands
 
 ## Assets
 
@@ -62,7 +60,7 @@ Logos and cake pieces:
 | Cars | Real BMW photos on white. Hood or wheel badges checked as quartered roundels: `bmw_white_car.jpg`, `bmw_m4_real.jpg`, `bmw_m5_photo.jpg`, `bmw_x5_real.jpg`, `bmw_blue_car.jpg`, `bmw_z4_photo.jpg`, `bmw_m3_real.jpg` |
 | Wheel | `bmw_wheel.jpg`. Center badge letters read B, M, W |
 | M4 | `bmw_m4_text.jpg` |
-| Flags, bands, tires, trophy | Clean artwork on white, large enough to cut |
+| Flags, bands, tires | Clean artwork on white, large enough to cut |
 
 Do not use `bmw_logo_official.jpg`. Its center is a swirl, not four quarters. Do not use `bmw_m_stripes.jpg`; the middle stripe is purple. Do not use the purple “M Performance” badge. Do not use `bmw_i8_real.jpg`; its wheel badge is not the real roundel.
 

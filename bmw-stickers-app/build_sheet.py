@@ -229,7 +229,6 @@ def main():
         "wheel": load_cutout("bmw_wheel.jpg"),
         "flags": connected_graphic(Image.open(ASSETS / "checkered_flags.jpg"), close_px=24),
         "tires": load_cutout("tire_stack.jpg"),
-        "trophy": load_cutout("gold_trophy.jpg"),
         "mlogo": load_cutout("bmw_m_logo_official.png", thresh=18),
         "roundel": load_cutout("bmw_roundel_official.png", thresh=18),
         "m4": connected_graphic(Image.open(ASSETS / "bmw_m4_text.jpg"), close_px=46),
@@ -241,41 +240,29 @@ def main():
     def put(name, key, x, y, width):
         sheet.paste(name, fit_width(art[key], width), x, y)
 
-    # Free silhouettes, mixed sizes, open white between them.
+    # Free silhouettes. A few larger logos, not a row of repeats.
     put("white convertible", "white", 6.5, 6.4, 93.0)
     put("red M4", "red", 110.2, 6.8, 93.2)
 
     put("gray M5", "m5", 6.5, 56.2, 94.0)
     put("black X5", "x5", 109.8, 55.6, 93.6)
 
-    put("blue sedan", "blue", 6.5, 111.2, 100.0)
-    put("roundel large", "roundel", 115.0, 110.0, 33.0)
-    put("roundel medium", "roundel", 153.5, 112.5, 27.0)
-    put("roundel small", "roundel", 186.0, 114.0, 17.5)
+    put("blue sedan", "blue", 6.5, 112.0, 96.0)
+    put("roundel large", "roundel", 111.5, 106.8, 44.0)
+    put("roundel medium", "roundel", 162.5, 110.8, 36.0)
 
-    put("orange Z4", "z4", 6.5, 150.0, 104.0)
-    put("M logo", "mlogo", 118.0, 150.4, 50.0)
-    put("roundel 20", "roundel", 176.5, 149.6, 22.0)
-    put("blue M3", "m3", 117.2, 174.4, 85.5)
+    put("orange Z4", "z4", 6.5, 157.2, 98.0)
+    put("M logo", "mlogo", 114.0, 157.0, 74.0)
+    put("blue M3", "m3", 114.0, 189.2, 88.0)
 
-    put("wheel", "wheel", 6.8, 207.2, 27.5)
-    put("flags", "flags", 40.6, 209.6, 30.5)
-    put("tires", "tires", 80.4, 208.6, 23.5)
-    put("trophy", "trophy", 110.4, 208.4, 20.4)
-    put("wheel small", "wheel", 138.0, 208.8, 25.5)
-    put("roundel 22", "roundel", 176.0, 210.4, 22.0)
+    put("wheel", "wheel", 10.0, 223.8, 30.0)
+    put("flags", "flags", 52.0, 222.2, 40.0)
+    put("tires", "tires", 104.0, 223.2, 26.0)
+    put("wheel small", "wheel", 144.0, 223.8, 30.0)
 
-    put("M4 wordmark", "m4", 7.0, 240.8, 94.0)
-    put("roundel 18", "roundel", 112.0, 240.2, 16.0)
-    put("roundel 16", "roundel", 134.0, 240.6, 15.0)
-    put("roundel 15", "roundel", 155.0, 240.8, 14.5)
-    put("roundel 14", "roundel", 175.5, 241.0, 14.0)
-
-    put("checkered band", "band", 8.0, 261.4, 120.0)
-    put("roundel band", "roundel", 145.0, 261.0, 16.0)
-    put("roundel band small", "roundel", 167.0, 261.4, 15.0)
-    put("roundel band tiny", "roundel", 187.5, 261.8, 14.0)
-    put("checkered band short", "band", 42.0, 279.6, 96.0)
+    put("M4 wordmark", "m4", 8.0, 259.0, 112.0)
+    put("checkered band", "band", 8.0, 279.6, 108.0)
+    put("checkered band short", "band", 124.5, 280.2, 74.0)
 
     sheet.check_gaps()
     bottom = max(y + h for _, _, y, _, h, _ in sheet.placed)
