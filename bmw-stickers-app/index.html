@@ -1,232 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMW Cake Stickers - A4 Print</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        @page {
-            size: A4 portrait;
-            margin: 5mm;
-        }
-        
-        body {
-            width: 210mm;
-            height: 297mm;
-            margin: 0 auto;
-            padding: 5mm;
-            background: white;
-            font-family: Arial, sans-serif;
-        }
-        
-        .sticker-sheet {
-            width: 100%;
-            height: 287mm;
-            display: flex;
-            flex-wrap: wrap;
-            align-content: flex-start;
-            justify-content: center;
-            gap: 3mm;
-        }
-        
-        .sticker {
-            background: white;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        
-        .sticker img {
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-        }
-        
-        /* Car stickers - large */
-        .car-large {
-            width: 95mm;
-            height: 55mm;
-        }
-        
-        /* Logo stickers - medium */
-        .logo-medium {
-            width: 45mm;
-            height: 45mm;
-        }
-        
-        /* Logo stickers - small */
-        .logo-small {
-            width: 30mm;
-            height: 30mm;
-        }
-        
-        /* M stripes */
-        .stripes {
-            width: 25mm;
-            height: 50mm;
-        }
-        
-        /* Flags */
-        .flags {
-            width: 40mm;
-            height: 35mm;
-        }
-        
-        /* Wheel */
-        .wheel {
-            width: 35mm;
-            height: 35mm;
-        }
-        
-        /* Tires */
-        .tires {
-            width: 25mm;
-            height: 35mm;
-        }
-        
-        /* Trophy */
-        .trophy {
-            width: 25mm;
-            height: 35mm;
-        }
-        
-        /* Checkered band */
-        .band {
-            width: 95mm;
-            height: 15mm;
-        }
-        
-        @media print {
-            body {
-                -webkit-print-color-adjust: exact;
-                print-color-adjust: exact;
-            }
-            .no-print {
-                display: none;
-            }
-        }
-        
-        @media screen {
-            body {
-                border: 1px solid #ccc;
-                margin: 10px auto;
-            }
-            .print-btn {
-                position: fixed;
-                top: 10px;
-                right: 10px;
-                background: #0066B1;
-                color: white;
-                padding: 12px 24px;
-                border: none;
-                border-radius: 8px;
-                font-size: 16px;
-                cursor: pointer;
-                z-index: 1000;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW cake stickers — A4</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f3f3f3;
+      font-family: Arial, sans-serif;
+      color: #222;
+    }
+    .bar {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 14px 16px;
+      background: white;
+      border-bottom: 1px solid #ddd;
+    }
+    .bar p { margin: 0; }
+    a, button {
+      background: #111;
+      color: white;
+      border: 0;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 15px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .sheet {
+      width: min(210mm, 100%);
+      margin: 18px auto 32px;
+      background: white;
+      box-shadow: 0 2px 12px rgba(0,0,0,.12);
+    }
+    .sheet img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    @page { size: A4 portrait; margin: 0; }
+    @media print {
+      body { background: white; }
+      .bar { display: none; }
+      .sheet { margin: 0; width: 210mm; box-shadow: none; }
+      .sheet img { width: 210mm; height: 297mm; }
+    }
+  </style>
 </head>
 <body>
-    <button class="print-btn no-print" onclick="window.print()">Print A4</button>
-    
-    <div class="sticker-sheet">
-        <!-- Row 1: Two large BMW cars -->
-        <div class="sticker car-large">
-            <img src="assets/bmw_blue_car.jpg" alt="Blue BMW">
-        </div>
-        <div class="sticker car-large">
-            <img src="assets/bmw_white_car.jpg" alt="White BMW">
-        </div>
-        
-        <!-- Row 2: Logos, stripes, flags -->
-        <div class="sticker logo-medium">
-            <img src="assets/bmw_roundel_logo.jpg" alt="BMW Logo">
-        </div>
-        <div class="sticker logo-medium">
-            <img src="assets/bmw_roundel_logo.jpg" alt="BMW Logo">
-        </div>
-        <div class="sticker stripes">
-            <img src="assets/bmw_m_stripes.jpg" alt="M Stripes">
-        </div>
-        <div class="sticker stripes">
-            <img src="assets/bmw_m_stripes.jpg" alt="M Stripes">
-        </div>
-        <div class="sticker flags">
-            <img src="assets/checkered_flags.jpg" alt="Checkered Flags">
-        </div>
-        
-        <!-- Row 3: Small logos, wheels, tires, trophy -->
-        <div class="sticker logo-small">
-            <img src="assets/bmw_roundel_logo.jpg" alt="BMW Logo">
-        </div>
-        <div class="sticker logo-small">
-            <img src="assets/bmw_roundel_logo.jpg" alt="BMW Logo">
-        </div>
-        <div class="sticker wheel">
-            <img src="assets/bmw_wheel.jpg" alt="BMW Wheel">
-        </div>
-        <div class="sticker wheel">
-            <img src="assets/bmw_wheel.jpg" alt="BMW Wheel">
-        </div>
-        <div class="sticker tires">
-            <img src="assets/tire_stack.jpg" alt="Tires">
-        </div>
-        <div class="sticker trophy">
-            <img src="assets/gold_trophy.jpg" alt="Trophy">
-        </div>
-        
-        <!-- Row 4: More flags and stripes -->
-        <div class="sticker flags">
-            <img src="assets/checkered_flags.jpg" alt="Checkered Flags">
-        </div>
-        <div class="sticker stripes">
-            <img src="assets/bmw_m_stripes.jpg" alt="M Stripes">
-        </div>
-        <div class="sticker stripes">
-            <img src="assets/bmw_m_stripes.jpg" alt="M Stripes">
-        </div>
-        <div class="sticker logo-small">
-            <img src="assets/bmw_roundel_logo.jpg" alt="BMW Logo">
-        </div>
-        <div class="sticker logo-small">
-            <img src="assets/bmw_roundel_logo.jpg" alt="BMW Logo">
-        </div>
-        
-        <!-- Row 5: Wheels and tires -->
-        <div class="sticker wheel">
-            <img src="assets/bmw_wheel.jpg" alt="BMW Wheel">
-        </div>
-        <div class="sticker wheel">
-            <img src="assets/bmw_wheel.jpg" alt="BMW Wheel">
-        </div>
-        <div class="sticker tires">
-            <img src="assets/tire_stack.jpg" alt="Tires">
-        </div>
-        <div class="sticker trophy">
-            <img src="assets/gold_trophy.jpg" alt="Trophy">
-        </div>
-        <div class="sticker logo-small">
-            <img src="assets/bmw_roundel_logo.jpg" alt="BMW Logo">
-        </div>
-        <div class="sticker logo-small">
-            <img src="assets/bmw_roundel_logo.jpg" alt="BMW Logo">
-        </div>
-        
-        <!-- Row 6: Checkered bands -->
-        <div class="sticker band">
-            <img src="assets/checkered_band.jpg" alt="Checkered Band">
-        </div>
-        <div class="sticker band">
-            <img src="assets/checkered_band.jpg" alt="Checkered Band">
-        </div>
-    </div>
+  <div class="bar">
+    <p>A4 sticker sheet. Cut along the light gray lines.</p>
+    <button onclick="window.print()">Print A4</button>
+    <a href="bmw_cake_stickers_a4.pdf" download>Download PDF</a>
+  </div>
+  <div class="sheet">
+    <img src="bmw_cake_stickers_a4.png" alt="A4 sheet of BMW cake stickers">
+  </div>
 </body>
 </html>
