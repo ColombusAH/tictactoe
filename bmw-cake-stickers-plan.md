@@ -4,82 +4,78 @@ Plan for one printable A4 portrait sheet. Stickers will be cut out and placed on
 
 ## What went wrong
 
-The last sheet used a drawn BMW roundel. The letters and the blue-and-white center were not the official logo. That sheet is not usable.
+An earlier sheet used a drawn BMW roundel. The letters and the blue-and-white center were not the official logo. That sheet is not usable.
 
-The official logo for the new sheet is the Wikimedia Commons BMW roundel, with the real **B M W** letters and the real quartered center.
+The official logo on this sheet is the Wikimedia Commons BMW roundel, with the real **B M W** letters and the real quartered center.
+
+The next sheet put every piece inside a gray card. Those cards are gone. Each sticker now sits free on the white page, with its own outline, like a loose sticker sheet.
 
 ## What the cake photos show
 
-- Official BMW roundel, large on the side and on top
-- A real BMW car as the main topper: white M4 convertible, or a blue BMW coupe
+- Official BMW roundel, in more than one size
+- Real BMW cars as cake toppers
 - BMW M stripes: light blue, dark blue, red
 - **M4** beside the stripes
-- Checkered flags, and a checkered band around the cake
+- Checkered flags, and a checkered band
 - Wheels and a tire stack
-- A gold trophy on one cake
+- A gold trophy
 
 No child’s name is included. The cakes use different names.
 
 ## Sheet rules
 
-- A4 portrait, white background, ready to print
-- A few large stickers, with open space between them
-- Each sticker keeps a white margin, so there is room to cut and hold the piece
-- About 4 mm of white around the artwork, and about 8–10 mm between stickers
-- A light cut guide around each sticker
-- Nothing closer than about 8 mm to the page edge
+- A4 portrait, 300 DPI, white background, ready to print
+- Stickers are free silhouettes. No card frames and no gray cut boxes
+- At least 5 mm of white between stickers, so each piece can be cut out
+- At least 5.5 mm from the page edge
+- Wordmarks, flags, and checkered bands stay one piece, so they can be cut as a single sticker
 
 ## Stickers on the sheet
 
-1. White BMW car, large
-2. Blue BMW car, large
-3. Official BMW roundel, large
-4. Official BMW roundel, medium
-5. Official BMW M logo: the three stripes and the M
-6. M4 with the M stripes
-7. Checkered flags
-8. Long checkered band
-9. BMW wheel, with the official roundel in the center
-10. Tire stack
-11. Gold trophy
+Cars:
+
+1. White BMW M4 convertible
+2. Red BMW M4 coupe
+3. Gray BMW M5
+4. Black BMW X5
+5. Blue BMW sedan
+6. Orange BMW Z4
+7. Blue BMW M3
+
+Logos and cake pieces:
+
+8. Official BMW roundel, several sizes
+9. Official BMW M logo
+10. BMW M4 wordmark
+11. BMW wheels
+12. Checkered flags
+13. Tire stack
+14. Gold trophy
+15. Checkered bands
 
 ## Assets
 
 | Piece | Source |
 | --- | --- |
-| Roundel | Wikimedia Commons `BMW.svg`, rendered as `/tmp/bmw-real/logo_hi.png`. Letters checked: B, M, W. Center is four quarters |
-| Cars | White M4 convertible and blue BMW sedan already on white: `bmw_white_car.jpg`, `bmw_blue_car.jpg`. Hood badge is the real quartered roundel |
-| Wheel | `bmw_wheel.jpg`. Center badge letters read B, M, W |
+| Roundel | Wikimedia Commons `BMW.svg`, rendered as `bmw_roundel_official.png`. Letters checked: B, M, W. Center is four quarters |
 | M logo | Wikimedia Commons `BMW M logo.svg`: light blue, dark blue, red, and M |
+| Cars | Real BMW photos on white. Hood or wheel badges checked as quartered roundels: `bmw_white_car.jpg`, `bmw_m4_real.jpg`, `bmw_m5_photo.jpg`, `bmw_x5_real.jpg`, `bmw_blue_car.jpg`, `bmw_z4_photo.jpg`, `bmw_m3_real.jpg` |
+| Wheel | `bmw_wheel.jpg`. Center badge letters read B, M, W |
 | M4 | `bmw_m4_text.jpg` |
-| Flags, band, tires, trophy | Clean artwork on white, large enough to cut |
+| Flags, bands, tires, trophy | Clean artwork on white, large enough to cut |
 
-Do not use `bmw_logo_official.jpg`. Its center is a swirl, not four quarters. Do not use `bmw_m_stripes.jpg`; the middle stripe is purple. Do not use the purple “M Performance” badge.
-
-`bmw_roundel_logo.jpg` has real B M W letters, but the print sheet uses the Wikimedia roundel, which is sharper.
-
-## Layout on the page
-
-Top to bottom, with white space between the cards:
-
-1. White M4 convertible, full width
-2. Blue BMW sedan, full width
-3. Large roundel, official M logo, second roundel
-4. Wheel, checkered flags, tire stack, gold trophy
-5. M4 wordmark
-6. Long checkered band
-
-Each card is a white rectangle with a light gray cut line. The artwork sits inside with about 4 mm of white. Cards stay about 9 mm apart.
+Do not use `bmw_logo_official.jpg`. Its center is a swirl, not four quarters. Do not use `bmw_m_stripes.jpg`; the middle stripe is purple. Do not use the purple “M Performance” badge. Do not use `bmw_i8_real.jpg`; its wheel badge is not the real roundel.
 
 ## Output
 
 - `bmw-stickers-app/bmw_cake_stickers_a4.png`
 - `bmw-stickers-app/bmw_cake_stickers_a4.pdf`
 - The viewer in `bmw-stickers-app/index.html` shows the sheet and prints A4
+- `bmw-stickers-app/build_sheet.py` rebuilds the sheet
 
 ## Check before handing it over
 
 - Zoom the roundel: letters read B M W, center is four quarters
-- Cars are real BMWs on white, with no street or other cars left in the cutout
-- Stickers are few, large, and separated by white space
-- Each piece has a white margin for cutting
+- Cars are real BMWs, cut to their own outline, with no card around them
+- Stickers stay at least 5 mm apart
+- Wordmark, flags, and bands can be cut as one piece each
